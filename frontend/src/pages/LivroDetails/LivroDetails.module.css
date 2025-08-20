@@ -1,0 +1,34 @@
+.container {
+    padding: 1rem; /* p-4 */
+  }
+  
+  .title {
+    font-size: 1.25rem; /* text-xl */
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+  }
+  
+  .info {
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+    color: #374151; /* cinza escuro */
+  }
+  
+  .linkBack {
+    color: #3b82f6; /* azul */
+    text-decoration: none;
+    font-weight: 500;
+    display: inline-block;
+    margin-top: 1rem;
+  }
+  
+  .linkBack:hover {
+    text-decoration: underline;
+  }
+  
+  .loading {
+    font-size: 1rem;
+    color: #6b7280; /* cinza médio */
+    text-align: center;
+  }
+  

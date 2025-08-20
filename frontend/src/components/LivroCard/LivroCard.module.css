@@ -1,0 +1,74 @@
+.card {
+    padding: 0.75rem;
+    border: 1px solid #e5e7eb; /* cinza claro */
+    border-radius: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  }
+  
+  .info {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .titulo {
+    font-weight: 700;
+    font-size: 1.125rem; /* 18px */
+    margin-bottom: 0.25rem;
+  }
+  
+  .autor {
+    color: #4b5563; /* cinza médio */
+    margin-bottom: 0.25rem;
+  }
+  
+  .detalhes {
+    font-size: 0.875rem; /* 14px */
+    margin-bottom: 0.25rem;
+  }
+  
+  .preco {
+    color: #16a34a; /* verde */
+    font-weight: 600;
+  }
+  
+  .actions {
+    display: flex;
+    gap: 0.75rem;
+  }
+  
+  .linkVer {
+    color: #3b82f6; /* azul */
+    text-decoration: none;
+  }
+  
+  .linkVer:hover {
+    text-decoration: underline;
+  }
+  
+  .linkEditar {
+    color: #facc15; /* amarelo */
+    text-decoration: none;
+  }
+  
+  .linkEditar:hover {
+    text-decoration: underline;
+  }
+  
+  .btnExcluir {
+    color: #ef4444; /* vermelho */
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    font: inherit;
+    text-decoration: none;
+  }
+  
+  .btnExcluir:hover {
+    text-decoration: underline;
+  }
+  

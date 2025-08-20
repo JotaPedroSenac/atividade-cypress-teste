@@ -1,0 +1,50 @@
+.container {
+    padding: 1.5rem; /* p-6 */
+    text-align: center;
+  }
+  
+  .title {
+    font-size: 1.5rem; /* text-2xl */
+    font-weight: 700;
+    margin-bottom: 1rem; /* mb-4 */
+  }
+  
+  .subtitle {
+    margin-bottom: 1.5rem; /* mb-6 */
+    color: #4b5563; /* cinza */
+  }
+  
+  .actions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem; /* gap-4 */
+  }
+  
+  .buttonBlue {
+    background-color: #3b82f6; /* azul */
+    color: #ffffff;
+    padding: 0.75rem 1.5rem; /* px-6 py-3 */
+    border-radius: 0.5rem; /* rounded-lg */
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.2s;
+  }
+  
+  .buttonBlue:hover {
+    background-color: #2563eb; /* azul mais escuro */
+  }
+  
+  .buttonGreen {
+    background-color: #10b981; /* verde */
+    color: #ffffff;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.2s;
+  }
+  
+  .buttonGreen:hover {
+    background-color: #059669; /* verde mais escuro */
+  }
+  

@@ -1,0 +1,16 @@
+.container {
+    padding: 1rem; /* p-4 */
+  }
+  
+  .title {
+    font-size: 1.25rem; /* text-xl */
+    font-weight: 700;
+    margin-bottom: 1rem; /* mb-4 */
+  }
+  
+  .loading {
+    font-size: 1rem;
+    color: #6b7280; /* cinza médio */
+    text-align: center;
+  }
+  
