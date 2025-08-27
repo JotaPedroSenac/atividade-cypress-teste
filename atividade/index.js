@@ -1,5 +1,7 @@
 const express = require('express');
 const { sequelize } = require('./src/config/configDB');
+const swaggerUi = require('swagger-ui-express');
+const swaggerDocument = require('./APIlivros.openapi.json');
 const cors = require('cors');
 require('dotenv').config();
 const livroRoutes = require('./src/modules/livro/routes/livroRoutes');
@@ -10,6 +12,7 @@ app.use(cors());
 
 app.use(express.json());
 app.use('/livros', livroRoutes);
+app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(swaggerDocument))
 
 //await sequelize.sync({ force: true })
 
